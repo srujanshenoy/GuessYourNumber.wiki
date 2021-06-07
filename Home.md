@@ -1,4 +1,4 @@
-# Logic
+# Logic(How it works.)
 HOW DOES IT WORK?
 it works using binary.
 When you enter 'N', It is a 0.
