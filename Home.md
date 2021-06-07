@@ -12,6 +12,7 @@ When I was 6-7 years old, I discovered how it worked & how to scale it.
 The original version had 128 numbers!!!
 I didn't wanna go anywhere close to that much.
 so I went with 16 instead.
+I am 9 right now.
 ### how did it look?
 it had cards with numbers.
 the guesser would take the upper right corner of every card they said they had their number in.
