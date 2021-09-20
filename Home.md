@@ -20,7 +20,7 @@ it had cards with numbers.
 the guesser would take the upper right corner of every card they said they had their number in, and add them. It would be their number
 #### Convert binary yo decimal(normal). 
 ... n   n   n   n
-...___ ___ ___ ___ 
+..._ _ _ _ 
 ...2^3 2^2 2^1 2^0
 you only have 0 & 1 in binary counting. 
 you take the places which have 1 on top and add the values.
